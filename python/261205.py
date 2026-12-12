@@ -100,8 +100,8 @@
 # b_date = id[2:6]
 # print(b_date)
 # code = "타파에벅서이썬스나짱만스"
-# # decode = code[11]+code[0]+code[3]+code[7]+code[2]+code[4]+code[10]+code[8]
-# # print(decode)
+# decode = code[11]+code[0]+code[3]+code[7]+code[2]+code[4]+code[10]+code[8]
+# print(decode)
 # song = """동해불과 백두산이 마르고 닳도록
 # 하느님이 보우하사 우리나라 만세.
 # 무궁화 삼천리 화려 강산
@@ -109,3 +109,84 @@
 # print(song[33:35])
 # print(song[68:70],"\n")
 # print(song[:49],song[34],song[50:],sep="")
+# poison = '이 파이썬 문장에는 독이 있어!'
+# print("독" in poison)
+# print("약" not in poison)
+# print("연산자" in "연" + "산자")
+# beans = """강낭콩 옆 빈 콩깍지는 완두콩 깐 빈 콩깍지고 완두콩 옆
+# 빈 콩깍지는 강낭콩 깐 빈 콩깍지다."""
+# print(f"첫번째 완두콩은 {beans.find("완두콩")}번째에 있습니다.")
+# print(f"두번째 완두콩은 {beans.rfind("완두콩")}번째에 있습니다.")
+# print(beans[beans.find("완두콩"):beans.find("고")])
+# print(beans[beans.rfind("강낭콩"):beans.rfind("다")])
+# email = input("이메일을 입력해주세요 : ")
+# print(f"이 이메일의 아이디는 {email[:email.find("@")]}입니다.")
+# phone = input("전화번호 입력 : ")
+# p1, p2, p3 = phone.split("-")
+# print(p1)
+# print(p2)
+# print(p3)
+# file = input("파일명을 입력해주세요 : ")
+# print(f"{file} 파일을 {file.replace("jpg", "png")} 파일로 변경했습니다.")
+# hello = "Hello, Python! Hello, String!"
+# print(hello.upper())
+# print(hello.lower())
+# name = input("영화 제목을 입력하세요 : ")
+# year = input("개봉 년도를 입력하세요 : ")
+# actor = input("주연 배우를 입력하세요 : ")
+# str = "{}은(는) {}년에 개봉한 {} 주연의 영화입니다.".format(name, year, actor)
+# print(str)
+# id = input("아이디를 입력해주세요(6글자 이상) : ")
+# encode_id = id[:3] + "*" * (len(id) - 3)
+# print(f"암호화된 아이디 : {encode_id}")
+# num = int(input("숫자를 입력해주세요 : "))
+# print(num + 50)
+# print(num - 50)
+# print(num * 50)
+# print(f"{num / 50:.3f}")
+# w1 = 3
+# w2 = 4
+# h = 5
+# print(f"사다리꼴의 넓이는 ({w1} + {w2}) * {h} / 2 = {(w1 + w2) * h / 2}")
+# num = int(input("숫자를 입력해주세요 : "))
+# print(num // 4)
+# print(num % 4)
+# print(num ** 4)
+# weight = int(input("몸무게(kg)을 입력하세요 : "))
+# height = float(input("키(m)를 입력하세요 : "))
+# bmi = weight / (height ** 2)
+# print(f"BMI 지수는 {bmi:.2f}")
+# wallet = 1000
+# price = int(input("물건의 가격을 입력해주세요 : "))
+# wallet -= price
+# obak = wallet // 500
+# wallet %= 500
+# bak = wallet // 100
+# wallet %= 100
+# osip = wallet // 50
+# wallet %= 50
+# sip = wallet // 10
+# print(f"500원 {obak}개")
+# print(f"100원 {bak}개")
+# print(f"50원 {osip}개")
+# print(f"10원 {sip}개")
+# num = int(input("다섯 자리 숫자를 입력합니다 : "))
+# num1 = num % 10
+# num10 = (num % 100) // 10
+# num100 = (num % 1000) // 100
+# num1000 = (num % 10000) // 1000
+# num10000 = num // 10000
+# print(f"만의 자리 : {num10000}")
+# print(f"천의 자리 : {num1000}")
+# print(f"백의 자리 : {num100}")
+# print(f"십의 자리 : {num10}")
+# print(f"일의 자리 : {num1}")
+# nums = input("숫자 3개를 입력해주세요 : ")
+# num1, num2, num3 = nums.split(" ")
+# num = 100
+# num -= int(num1)
+# num -= int(num2)
+# num -= int(num3)
+# print(num)
+bbiyak = "삐약"
+count = int(input())
