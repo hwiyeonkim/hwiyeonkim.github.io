@@ -188,5 +188,68 @@
 # num -= int(num2)
 # num -= int(num3)
 # print(num)
-bbiyak = "삐약"
-count = int(input())
+# bbiyak = "삐약"
+# count = int(input("숫자를 입력해주세요 : "))
+# bbiyak *= count
+# print(bbiyak)
+# num = 1357
+# rest = num
+# rest %= 10
+# num //= 10
+# print(rest)
+# rest = num
+# rest %= 10
+# num //= 10
+# print(rest)
+# rest = num
+# rest %= 10
+# num //= 10
+# print(rest)
+# print(num)
+# nums = input("숫자 5개를 입력해주세요 : ")
+# num1, num2, num3, num4, num5 = nums.split(" ")
+# total = num1 + num2 + num3 + num4 + num5
+# total /= 5
+# print(f"{total:.3f}")
+# strings = input("문자열을 입력해주세요 : ").split(" ")
+# string = strings[0]
+# result = string[0].upper()
+# result += string[1:].lower()
+# result += " "
+# string = strings[1]
+# result += string[0].upper()
+# result += string[1:].lower()
+# print(result)
+# num1 = int(input("숫자를 입력해주세요 : "))
+# print(f"{num1 < 100}")
+# num2 = int(input("숫자를 입력해주세요 : "))
+# result = 30 < num2 < 60
+# print(result)
+# num = int(input("숫자를 입력해주세요 : "))
+# check = num == 0 or num == 10 or num == 100
+# print(check)
+# num = int(input("숫자를 입력해주세요 : "))
+# check = num != 0 and (num % 2 == 1 or num % 8 == 0)
+# print(check)
+# num = int(input("숫자를 입력해주세요 : "))
+# if num % 2 == 0:
+#     print(f'{num}은(는) 짝수입니다.')
+# temp = int(input("현재 온도를 입력해주세요 : "))
+# print("날씨 상태 : ",end="")
+# if temp < 25:
+#     print("시원한 날씨")
+# if 25 <= temp < 30:
+#     print("따뜻한 날씨")
+# if temp > 30:
+#     print("더운 날씨")
+# string = input("문자열을 입력하세요 : ")
+# if " " in string:
+#     print("공백이 포함되어 있습니다.")
+# if " " not in string:
+#     print("공백이 포함되어 있지 않습니다.")
+age = int(input("나이를 입력해주세요 : "))
+if age >= 15:
+    print("15세 관람가")
+if age >= 12:
+    print("12세 관람가")
+print("전체 관람가")
