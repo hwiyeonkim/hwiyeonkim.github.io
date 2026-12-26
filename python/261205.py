@@ -247,9 +247,137 @@
 #     print("공백이 포함되어 있습니다.")
 # if " " not in string:
 #     print("공백이 포함되어 있지 않습니다.")
-age = int(input("나이를 입력해주세요 : "))
-if age >= 15:
-    print("15세 관람가")
-if age >= 12:
-    print("12세 관람가")
-print("전체 관람가")
+# age = int(input("나이를 입력해주세요 : "))
+# if age >= 15:
+#     print("15세 관람가")
+# if age >= 12:
+#     print("12세 관람가")
+# print("전체 관람가")
+# key = input("방향키를 입력해주세요 (w/a/s/d) : ")
+# if key == 'w':
+#     print("위 방향키를 입력하셨습니다.")
+# elif key == 'a':
+#     print("좌 방향키를 입력하셨습니다.")
+# elif key == 's':
+#     print("아래 방향키를 입력하셨습니다.")
+# elif key == 'd':
+#     print("우 방향키를 입력하셨습니다.")
+# else:
+#     print("잘못 입력하셨습니다.")
+# num = int(input("숫자를 입력해주세요 : "))
+# if num == 0:
+#     print("number은 0입니다.")
+# elif num > 0:
+#     print("number은 양수입니다.")
+# else:
+#     print("number은 음수입니다.")
+# if num % 2 == 0:
+#     print("number은 짝수입니다.")
+# else:
+#     print("number은 홀수입니다.")
+# number = int (input("숫자를 입력해주세요.\n"))
+# if 10 <= number < 100:
+#     print("두자리 숫자입니다.")
+# else:
+#     print("두자리 숫자가 아닙니다.")
+# num = int(input("숫자를 입력해주세요 : "))
+# if num % 3 == 0:
+#     print("이 숫자는 3의 배수입니다.")
+#     if num % 2 == 0:
+#         print("이 숫자는 6의 배수입니다.")
+#     if num % 9 == 0:
+#         print("이 숫자는 9의 배수입니다.")
+# alpha = input("알파벳을 입력해주세요 : ")
+# if 'a' <= alpha <= 'z':
+#     print("소문자입니다.")
+# elif 'A' <= alpha <= 'Z':
+#     print("대문자입니다.")
+# num = int(input("숫자를 입력해주세요.(0~100) : "))
+# if 45 <= num <= 55:
+#     print("Perfect!!")
+# elif 35 <= num <= 65:
+#     print("Excellent!!")
+# else:
+#     print("Good!!")
+# year = int(input("연도를 입력해주세요\n"))
+# if year % 4 == 0 and year % 100 != 0 or year % 400 == 0:
+#     print("윤년입니다.")
+# else:
+#     print("윤년이 아닙니다.")
+# num1 = int(input("첫번째 숫자를 입력해주세요 : "))
+# num2 = int(input("두번째 숫자를 입력해주세요 : "))
+# num3 = int(input("세번째 숫자를 입력해주세요 : "))
+# if num1 > num2:
+#     temp = num1
+#     num1 = num2
+#     num2 = temp # num1 <= num2
+# if num2 > num3:
+#     temp = num2
+#     num2 = num3
+#     num3 = temp # num2 <= num3
+# if num1 > num2:
+#     temp = num1
+#     num1 = num2
+#     num2 = temp # num1 <= num2    num1 <= num2 <= num3
+# print(f"{num1} {num2} {num3}")
+# if num1 + 1 == num2 and num2 +1 == num3:
+#     print("스트레이트!")
+# else:
+#     print("X")
+# i = 0
+# while i < 5:
+#     print("파이썬")
+#     i += 1
+# i = 0
+# sum = 0
+# while i < 10:
+#     i += 1
+#     sum += i
+# print(sum)
+# i = 5
+# while i <= 200:
+#     print(i, end=' ')
+#     i += 5
+# print(' ')
+# i = 5
+# while i <= 200:
+#     print(i, end=' ')
+#     if i % 25 == 0:
+#         print(' ')
+#     i += 5
+# number = 1
+# multi = 1
+# while True:
+#     multi *= number
+#     if multi >= 5000:
+#         break
+#     number += 1
+# print(f"number : {number}")
+# print(f"multi : {multi}")
+# i = 0
+# while i < 49:
+#     i += 1
+#     if i % 3 == 0 or i % 5 == 0:
+#         continue
+#     print(i, end=' ')
+# num1 = int(input("숫자1 : "))
+# num2 = int(input("숫자2 : "))
+# if num1 > num2:
+#     temp = num1
+#     num1 = num2
+#     num2 = num1
+# while True:
+#     num1 += 1
+#     if num1 == num2:
+#         break
+#     print(f"{num1**2}",end=' ')
+string = input("문장을 입력해주세요 : ")
+print("바뀐 문장 : ",end='')
+i = 0
+while i < len(string):
+    if i % 2 == 0:
+        print(string[i],end='')
+    else:
+        print("■",end='')
+    i += 1
+print('')
